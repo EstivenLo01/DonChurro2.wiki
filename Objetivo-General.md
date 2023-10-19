@@ -1,0 +1,2 @@
+
+Se desarrollará una aplicación web que permitirá la automatización de la creación de facturas, lo que reducirá significativamente la necesidad de digitación manual. Además, el proyecto estará integrado con un servicio API de Siggo para generar facturas electrónicas y proporcionar informes a la DIAN.
